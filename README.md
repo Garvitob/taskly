@@ -10,7 +10,7 @@ Task and project management app built with Next.js 14, TypeScript, Prisma, and N
 - Zustand (client state)
 - Zod (validation)
 
-## Architecture
+## Architecturefdgszdg
 Feature-based structure under src/. API routes handle server logic. Zustand manages client state. Zod validates all inputs. Prisma singleton prevents connection issues in dev.
 
 ## Features
